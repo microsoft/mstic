@@ -29,7 +29,8 @@
 		"Origin/Threat": "China",
 		"Other names": "BARIUM, WICKED PANDA, APT41"
 	},
-	{	"Threat actor name": "Brocade Typhoon",
+	{	
+		"Threat actor name": "Brocade Typhoon",
 		"Origin/Threat": "China",
 		"Other names": "BORON, GOTHIC PANDA, UPS, APT3, OLDCARP, TG-0110, Red Sylvan, CYBRAN"
 	},
@@ -92,7 +93,7 @@
 		"Threat actor name": "Clay Typhoon",
 		"Origin/Threat": "China",
 		"Other names": "Storm-2416"
-	},	
+	},
 	{
 		"Threat actor name": "Copper Typhoon",
 		"Origin/Threat": "China",
