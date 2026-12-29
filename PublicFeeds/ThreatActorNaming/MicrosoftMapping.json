@@ -620,6 +620,11 @@
 		"Other names": "MONTI"
 	},
 	{
+		"Threat actor name": "Storm-1229",
+		"Origin/Threat": "Group in development",
+		"Other names": "Akira, PUNK SPIDER, GOLD SAHARA"
+	},	
+	{
 		"Threat actor name": "Storm-1249",
 		"Origin/Threat": "China",
 		"Other names": ""
@@ -704,7 +709,11 @@
 		"Origin/Threat": "Group in development",
 		"Other names": "DragonForce, Hackledorb"
 	},
-
+	{
+		"Threat actor name": "Storm-2453",
+		"Origin/Threat": "Russia",
+		"Other names": ""
+	},
 	{
 		"Threat actor name": "Storm-2460",
 		"Origin/Threat": "Group in development",
@@ -824,6 +833,16 @@
 		"Threat actor name": "Storm-3202",
 		"Origin/Threat": "Group in development",
 		"Other names": "ReDact, UNC6671"
+	},
+	{
+		"Threat actor name": "Storm-3206",
+		"Origin/Threat": "Group in development",
+		"Other names": "Orova group"
+	},
+		{
+		"Threat actor name": "Storm-3355",
+		"Origin/Threat": "Group in development",
+		"Other names": "The n0n group"
 	},
 	{
 		"Threat actor name": "Storm-3358",
