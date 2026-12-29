@@ -102,7 +102,7 @@
 		"Threat actor name": "Coral Sleet",
 		"Origin/Threat": "North Korea",
 		"Other names": "Storm-1877"
-	},	
+	},
 	{
 		"Threat actor name": "Cotton Sandstorm",
 		"Origin/Threat": "Iran",
@@ -128,7 +128,6 @@
 		"Origin/Threat": "China",
 		"Other names": "Storm-1849, UAT4356"
 	},
-
 	{
 		"Threat actor name": "Cuboid Sandstorm",
 		"Origin/Threat": "Iran",
@@ -178,7 +177,7 @@
 		"Threat actor name": "Frontier Blizzard",
 		"Origin/Threat": "Russia",
 		"Other names": "UNC5792"
-	},			
+	},
 	{
 		"Threat actor name": "Ghost Blizzard",
 		"Origin/Threat": "Russia",
@@ -328,7 +327,7 @@
 		"Threat actor name": "Obsidian Sandstorm",
 		"Origin/Threat": "Iran",
 		"Other names": ""
-	},	
+	},
 	{
 		"Threat actor name": "Octo Tempest",
 		"Origin/Threat": "Financially motivated",
@@ -503,7 +502,7 @@
 		"Threat actor name": "Storm-0216",
 		"Origin/Threat": "Financially motivated",
 		"Other names": "TUNNEL SPIDER, UNC2198, TWISTED SPIDER"
-	},	
+	},
 	{
 		"Threat actor name": "Storm-0230",
 		"Origin/Threat": "Group in development",
@@ -518,7 +517,7 @@
 		"Threat actor name": "Storm-0249",
 		"Origin/Threat": "Group in development",
 		"Other names": ""
-	},	
+	},
 	{
 		"Threat actor name": "Storm-0252",
 		"Origin/Threat": "Group in development",
@@ -538,7 +537,7 @@
 		"Threat actor name": "Storm-0302",
 		"Origin/Threat": "Group in development",
 		"Other names": "NARWHAL SPIDER, TA544"
-	},	
+	},
 	{
 		"Threat actor name": "Storm-0408",
 		"Origin/Threat": "Group in development",
@@ -573,7 +572,7 @@
 		"Threat actor name": "Storm-0593",
 		"Origin/Threat": "Russia",
 		"Other names": "InvisiMole"
-	},	
+	},
 	{
 		"Threat actor name": "Storm-0671",
 		"Origin/Threat": "Group in development",
@@ -603,7 +602,7 @@
 		"Threat actor name": "Storm-1125",
 		"Origin/Threat": "Belarus",
 		"Other names": "MoustachedBouncer"
-	},	
+	},
 	{
 		"Threat actor name": "Storm-1152",
 		"Origin/Threat": "Financially motivated",
@@ -623,15 +622,10 @@
 		"Threat actor name": "Storm-1229",
 		"Origin/Threat": "Group in development",
 		"Other names": "Akira, PUNK SPIDER, GOLD SAHARA"
-	},	
+	},
 	{
 		"Threat actor name": "Storm-1249",
 		"Origin/Threat": "China",
-		"Other names": ""
-	},
-	{
-		"Threat actor name": "Storm-1516",
-		"Origin/Threat": "Russia, Influence operations",
 		"Other names": ""
 	},
 	{
@@ -648,7 +642,7 @@
 		"Threat actor name": "Storm-1607",
 		"Origin/Threat": "Group in development",
 		"Other names": ""
-	},	
+	},
 	{
 		"Threat actor name": "Storm-1674",
 		"Origin/Threat": "Financially motivated",
@@ -658,7 +652,7 @@
 		"Threat actor name": "Storm-1747",
 		"Origin/Threat": "Group in development",
 		"Other names": ""
-	},	
+	},
 	{
 		"Threat actor name": "Storm-1811",
 		"Origin/Threat": "Financially motivated",
@@ -723,7 +717,7 @@
 		"Threat actor name": "Storm-2470",
 		"Origin/Threat": "Group in development",
 		"Other names": ""
-	},	
+	},
 	{
 		"Threat actor name": "Storm-2477",
 		"Origin/Threat": "Group in development",
@@ -743,7 +737,7 @@
 		"Threat actor name": "Storm-2581",
 		"Origin/Threat": "Financially motivated",
 		"Other names": "UNC6040"
-	},	
+	},
 	{
 		"Threat actor name": "Storm-2603",
 		"Origin/Threat": "China",
@@ -763,7 +757,7 @@
 		"Threat actor name": "Storm-2697",
 		"Origin/Threat": "Financially motivated",
 		"Other names": "The Gentlemen ransomware"
-	},	
+	},
 	{
 		"Threat actor name": "Storm-2755",
 		"Origin/Threat": "Financially motivated",
@@ -773,12 +767,12 @@
 		"Threat actor name": "Storm-2945",
 		"Origin/Threat": "Group in development",
 		"Other names": ""
-	},	
+	},
 	{
 		"Threat actor name": "Storm-2949",
 		"Origin/Threat": "Group in development",
 		"Other names": ""
-	},		
+	},
 	{
 		"Threat actor name": "Storm-2981",
 		"Origin/Threat": "Financially motivated",
@@ -839,7 +833,7 @@
 		"Origin/Threat": "Group in development",
 		"Other names": "Orova group"
 	},
-		{
+	{
 		"Threat actor name": "Storm-3355",
 		"Origin/Threat": "Group in development",
 		"Other names": "The n0n group"
@@ -903,7 +897,7 @@
 		"Threat actor name": "Viridian Vortex",
 		"Origin/Threat": "Pakistan",
 		"Other names": "Storm-0156, MYTHIC LEOPARD, APT36, SideCopy, Transparent Tribe"
-	},	
+	},
 	{
 		"Threat actor name": "Void Blizzard",
 		"Origin/Threat": "Russia",
